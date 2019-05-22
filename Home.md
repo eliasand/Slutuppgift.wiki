@@ -1,1 +1,2 @@
-Welcome to the AD-server wiki!
+## För att installera AD
+När du är inne i serverhanteraren klicka på 
