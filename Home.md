@@ -7,3 +7,6 @@ När du ska välja serverroller välj "Active Directory Domain Services", om Gui
 I funktioner behöver du inte ändra på något. Tryck bara på __nästa__.  
 I AD DS tryck på __nästa__.  
 Nu ska du bekräfta installationen genom att trycka på __installera__.  
+När installationen är klar tryck på __stäng__.  
+
+### Nu är AD installerat
