@@ -10,3 +10,9 @@ Nu ska du bekräfta installationen genom att trycka på __installera__.
 När installationen är klar tryck på __stäng__.  
 
 ### Nu är AD installerat
+En gul triangel borde nu synas bredvid en flagga i den övre delen av serverhanteraren. Tryck på flaggan.  
+Det borde stå att konfiguration behövs till AD DS. Tryck på __ Befordra den här servern till en domänkontrollant__.  
+Välj __lägg till ny skog__ och skriv i fältet vad ditt rotdomännamn ska vara.Jag valde (Viktors.Vinklar).  
+Klicka på __nästa__.  
+I "Alternativ för domänkontrollant" välj rätt funktionsnivåer. Välj också lösenord. Jag valde(@dmin908). Tryck på nästa.   
+Tryck på __nästa i "DNS-alternativ".  
