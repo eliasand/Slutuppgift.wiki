@@ -14,9 +14,9 @@ En gul triangel borde nu synas bredvid en flagga i den övre delen av serverhant
 Det borde stå att konfiguration behövs till AD DS. Tryck på __ Befordra den här servern till en domänkontrollant__.  
 Välj __lägg till ny skog__ och skriv i fältet vad ditt rotdomännamn ska vara.Jag valde (Viktors.Vinklar).  
 Klicka på __nästa__.  
-I "Alternativ för domänkontrollant" välj rätt funktionsnivåer. Välj också lösenord. Jag valde(@dmin908). Tryck på nästa.   
+I "Alternativ för domänkontrollant" välj rätt funktionsnivåer. Välj också lösenord. Jag valde(@dmin908). Tryck på __nästa__.   
 Tryck på __nästa i "DNS-alternativ".  
-Välj NetBIOS-domännamn. Jag har valt (VIKTORS). tryck __nästa.  
+Välj NetBIOS-domännamn. Jag har valt (VIKTORS). tryck __nästa__.  
 I "sökvägar" kan man låta allt vara som det är och klicka på __nästa__.  
 I "Granskningsalternativ" kan man läsa om valen man har gjort och om något ska ändras, om allt är rätt tryck på __nästa__.  
 Om du nu inte har några problem kan du trycka på __installera__.
