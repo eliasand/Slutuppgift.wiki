@@ -16,3 +16,7 @@ Välj __lägg till ny skog__ och skriv i fältet vad ditt rotdomännamn ska vara
 Klicka på __nästa__.  
 I "Alternativ för domänkontrollant" välj rätt funktionsnivåer. Välj också lösenord. Jag valde(@dmin908). Tryck på nästa.   
 Tryck på __nästa i "DNS-alternativ".  
+Välj NetBIOS-domännamn. Jag har valt (VIKTORS). tryck __nästa.  
+I "sökvägar" kan man låta allt vara som det är och klicka på __nästa__.  
+I "Granskningsalternativ" kan man läsa om valen man har gjort och om något ska ändras, om allt är rätt tryck på __nästa__.  
+Om du nu inte har några problem kan du trycka på __installera__.
