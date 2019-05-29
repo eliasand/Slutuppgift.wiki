@@ -26,3 +26,7 @@ Om du nu inte har några problem kan du trycka på __installera__.
 ## Nu ska vi Fixa OU delen
 I serverhanteraren tryck på __AD DS__ på den vänstra sidan. Högerklicka på den server som du vill skapa Ditt OU i. Tryck sen på __Active Directory -- användare och datorer__.   
 Tryck in dig till rätt skog som borde visas på vänstra sidan. Högerklicka sen i den tomma ytan, dra sen musen till __nytt__ och sen tryck på __organisationsenhet__.  
+Nu ska du kunna välja ett namn på din OU. Jag valde (Umeå).  
+Klicka sen på __OK__.  
+Du borde nu vara i ditt OU. Högerklicka i det tomma området och gör samma sak men tryck nu på __Grupp__.  
+Välj nu ett gruppnamn. Jag valde (Users), tryck sen __OK__.  
