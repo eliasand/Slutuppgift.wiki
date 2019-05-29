@@ -20,3 +20,9 @@ Välj NetBIOS-domännamn. Jag har valt (VIKTORS). tryck __nästa__.
 I "sökvägar" kan man låta allt vara som det är och klicka på __nästa__.  
 I "Granskningsalternativ" kan man läsa om valen man har gjort och om något ska ändras, om allt är rätt tryck på __nästa__.  
 Om du nu inte har några problem kan du trycka på __installera__.
+
+## Nu är AD:et konfigurerat
+  
+## Nu ska vi Fixa OU delen
+I serverhanteraren tryck på __AD DS__ på den vänstra sidan. Högerklicka på den server som du vill skapa Ditt OU i. Tryck sen på __Active Directory -- användare och datorer__.   
+Tryck in dig till rätt skog som borde visas på vänstra sidan. Högerklicka sen i den tomma ytan, dra sen musen till __nytt__ och sen tryck på __organisationsenhet__.  
