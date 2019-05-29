@@ -29,4 +29,7 @@ Tryck in dig till rätt skog som borde visas på vänstra sidan. Högerklicka se
 Nu ska du kunna välja ett namn på din OU. Jag valde (Umeå).  
 Klicka sen på __OK__.  
 Du borde nu vara i ditt OU. Högerklicka i det tomma området och gör samma sak men tryck nu på __Grupp__.  
-Välj nu ett gruppnamn. Jag valde (Users), tryck sen __OK__.  
+Välj nu ett gruppnamn. Jag valde (Users), tryck sen __OK__. Jag gjorde också gjort en grupp som heter (Computers) och en som heter (Servers), alla i samma OU.  
+Skapa också en organisationsenhet som kan användas som kan användas som behållare av användare och datorer.  
+I behållaren ska vi skapa en användare. högerklicka i organisationsenheten och i "nytt" tryck på __Användare__.  
+En användare behöver ett namn, ett användarnamn och ett lösenord.  
