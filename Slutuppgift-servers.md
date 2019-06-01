@@ -35,3 +35,5 @@ I behållaren ska vi skapa en användare. högerklicka i organisationsenheten oc
 En användare behöver ett namn, ett användarnamn och ett lösenord.  
 Jag skapade också tre andra grupper (Arkitekter, Admin och Ekonomi), det gjorde jag på samma sätt som dem andra grupperna.  
 För att sätta en användare i en grupp dubbelklicka på en användare och på __medlem i__. Tryck på __Lägg till...__ och skriv in gruppen som användaren ska vara i i textfältet. Om man är osäker på om man har skrivit rätt kan man trycka på __Kontrollera namn__. Klicka sen på __OK__.  
+
+Nu borde allt vara installerat och skapat.
