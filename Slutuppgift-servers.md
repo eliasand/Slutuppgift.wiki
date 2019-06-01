@@ -33,3 +33,5 @@ Välj nu ett gruppnamn. Jag valde (Users), tryck sen __OK__. Jag gjorde också g
 Skapa också en organisationsenhet som kan användas som kan användas som behållare av användare och datorer.  
 I behållaren ska vi skapa en användare. högerklicka i organisationsenheten och i "nytt" tryck på __Användare__.  
 En användare behöver ett namn, ett användarnamn och ett lösenord.  
+Jag skapade också tre andra grupper (Arkitekter, Admin och Ekonomi), det gjorde jag på samma sätt som dem andra grupperna.  
+För att sätta en användare i en grupp dubbelklicka på en användare och på __medlem i__. Tryck på __Lägg till...__ och skriv in gruppen som användaren ska vara i i textfältet. Om man är osäker på om man har skrivit rätt kan man trycka på __Kontrollera namn__. Klicka sen på __OK__.  
