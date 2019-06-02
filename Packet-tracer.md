@@ -21,3 +21,14 @@ fe 0/12 till stationär dator
 ge 0/1 till router  
 
 ## IP
+172.16.0.1 - router  
+172.16.0.2 - switch  
+172.16.0.3 - server  
+172.16.0.4 - server  
+172.16.0.5 - accesspunkt kontroller  
+172.16.0.6 - accesspunkt  
+172.16.0.7 - accesspunkt  
+172.16.0.8 - accesspunkt  
+172.16.0.20-254 - DHCP  
+
+##
