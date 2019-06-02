@@ -29,6 +29,17 @@ ge 0/1 till router
 172.16.0.6 - accesspunkt  
 172.16.0.7 - accesspunkt  
 172.16.0.8 - accesspunkt  
+172.16.0.15-19 - övrigt  
 172.16.0.20-254 - DHCP  
 
-##
+## konfigurering
+sätt DHCP till 172.16.0.20 255.255.0.0  
+
+konfigurera AAA med:  
+client name Viktors.V  
+client IP 172.16.0.15  
+secret Elochenergi@123  
+servertype radius  
+
+konfigurera en dator till vlan 2  
+[Hjälp](https://github.com/NTIG-Umea/natverksskolan/wiki/Cisco:-Switch-IP)  
