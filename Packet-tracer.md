@@ -43,3 +43,8 @@ servertype radius
 
 konfigurera en dator till vlan 2  
 [Hjälp](https://github.com/NTIG-Umea/natverksskolan/wiki/Cisco:-Switch-IP)  
+
+sätt accesspunkt kontrollen på vlan 2 och konfigurera den genom datorn.
+
+##   
+se om allt fungerar genom att "pinga" i terminalen med några datorer.  
